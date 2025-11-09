@@ -1,0 +1,31 @@
+.main{
+    background-color: var(--ghost);
+    color: var(--black-cat); /*Color of text*/
+
+    /* Apply to all four sides */
+    padding: 1rem; /*'rem': Root element*/
+    
+    border-radius: 8px; /*Rounds the edges*/
+}
+
+.homeImg {
+    float: left; /* Places the image on the left side of the container*/
+    height: 10rem;
+
+    /* top | right | bottom | left */
+    /*padding: 0 1rem 0 0;*/
+
+    border-radius: 8px;
+}
+
+/*Adjusts for screen size*/
+@media screen and (max-width: 720px) {
+    .main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .homeImg {
+        float: none;
+    }
+}

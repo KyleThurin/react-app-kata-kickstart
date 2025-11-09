@@ -1,0 +1,19 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+
+    background-color: var(--candy-apple);
+    color: var(--ghost);
+    
+    align-items: center;
+
+    /* top and bottom | left and right */
+    padding: 0 1rem;
+
+    border-radius: 8px; /*Rounds the edges*/
+    margin-top: 1em;
+}
+
+.footerImg {
+    height: 2rem;
+}

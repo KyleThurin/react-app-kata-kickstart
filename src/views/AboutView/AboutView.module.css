@@ -1,0 +1,44 @@
+.main {
+  background-color: var(--ghost);
+  color: var(--black-cat); /*Color of text*/
+  padding: 1rem; /*'rem': Root element*/
+  border-radius: 8px; /*Rounds the edges*/
+  text-align: center;
+}
+
+.lighthouseImg {
+  max-width: 100%;
+  height: 60vh;
+  border-radius: 8px; /*Rounds the edges*/
+}
+
+.imgAbout{
+  float: left;
+  height: 10rem;
+  border-radius: 8px;
+}
+  
+.imgGroup{
+  display:flex;
+  justify-content: space-between;
+}
+
+.img {
+  border: 0.25rem solid var(--black-cat);
+  border-radius: 50%;
+  height:10rem;
+  width: auto;
+}
+
+  /*Adjusts for screen size*/
+  @media screen and (max-width: 720px) {
+    .imgGroup {
+      flex-direction: column;
+    }
+  
+    .main{
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+    }
+  }

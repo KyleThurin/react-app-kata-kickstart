@@ -1,0 +1,43 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--candy-apple);
+    align-items: center;
+
+    /* top | right | bottom | left */
+    padding: 1rem 1rem 1rem 1rem;
+    
+    border-radius: 8px; /*Rounds the edges*/
+    margin-bottom: 1em;
+}
+
+.img {
+    height: 3rem;
+    border-radius: 8px; /*Rounds the edges*/
+}
+
+/*
+.headerNav {
+    padding: 0 0.5rem;
+    color: var(--ghost);
+}
+*/
+
+.navLink {
+    padding: 0.5rem 1rem;
+    margin-left: 0.5rem; /* Adds space between the "buttons" */
+    text-decoration: none; /* Remove underline */
+    
+    color: var(--black-cat); /*Text color*/
+    background-color: var(--ghost);
+
+    border: 2px solid var(--ghost); 
+    border-radius: 8px;
+    transition: background-color 0.3s, opacity 0.3s; 
+}
+
+.navLink:hover {
+    background-color: transparent; /* Remove background on hover */
+    color: var(--black-cat); 
+    opacity: 0.8;
+}
